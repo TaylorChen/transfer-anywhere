@@ -1,0 +1,7 @@
+{
+  "name": "Transfer Anywhere",
+  "description": "A cross-platform local network file transfer tool inspired by Landrop. Secure, fast, and quality-preserving.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
